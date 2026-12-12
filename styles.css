@@ -203,15 +203,18 @@ a { color: inherit; text-decoration: none; }
 
 .contact-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
 .contact-copy p { color: var(--muted); }
+.contact-points { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+.contact-point { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: rgba(47,107,255,0.08); color: var(--accent-dark); font-size: 0.82rem; font-weight: 700; border: 1px solid rgba(47,107,255,0.14); }
+.contact-point::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 3px rgba(19,184,161,0.15); }
 .contact-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 26px; }
 .contact-item {
-  display: flex; align-items: center; gap: 14px; padding: 14px 16px;
-  border: 1px solid var(--line); border-radius: 12px; background: #fff; min-width: 0;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  display: flex; align-items: center; gap: 14px; padding: 16px 18px;
+  border: 1px solid var(--line); border-radius: 14px; background: #fff; min-width: 0;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
-a.contact-item:hover { border-color: var(--accent); transform: translateY(-2px); }
+a.contact-item:hover { border-color: #b9cff5; transform: translateY(-3px); box-shadow: 0 14px 28px -18px rgba(16,35,61,0.35); }
 .ci-icon {
-  width: 42px; height: 42px; border-radius: 10px; background: rgba(47, 107, 255, 0.1);
+  width: 46px; height: 46px; border-radius: 12px; background: linear-gradient(135deg, rgba(47,107,255,0.14), rgba(19,184,161,0.12));
   color: var(--accent); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
 }
 .contact-item strong { font-weight: 700; }
