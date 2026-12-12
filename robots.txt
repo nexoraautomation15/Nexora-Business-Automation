@@ -1,0 +1,3 @@
+﻿User-agent: *
+Allow: /
+Sitemap: https://nexorautomation.in/sitemap.xml
