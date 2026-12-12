@@ -285,3 +285,10 @@ a.contact-item:hover { border-color: var(--accent); transform: translateY(-2px);
   .contact-form-wrap { padding: 24px; }
   h1 { font-size: 2rem; }
 }
+.lead-form .consent {
+  display: flex; flex-direction: row; align-items: flex-start; gap: 10px;
+  font-size: 0.82rem; font-weight: 500; color: var(--muted); line-height: 1.4;
+}
+.lead-form .consent input[type="checkbox"] { width: 16px; height: 16px; margin-top: 2px; flex-shrink: 0; accent-color: var(--accent); }
+.form-foot.error { color: #d9534f; }
+.form-foot.success { color: #0f8a6a; font-weight: 600; }

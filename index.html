@@ -9,12 +9,26 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Nexora Business Automation | MIS, Dashboards & Website Upgrades" />
   <meta property="og:description" content="Automated MIS reporting, dashboards and website upgrades for growing businesses in Thane West, Maharashtra." />
+  <meta property="og:url" content="https://nexorautomation.in/" />
   <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nexora Business Automation | MIS, Dashboards & Website Upgrades" />
+  <meta name="twitter:description" content="Automated MIS reporting, dashboards and website upgrades for growing businesses in Thane West, Maharashtra." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://nexorautomation.in/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1a2f'/%3E%3Cpath d='M18 44V20l14 16 14-16v24' fill='none' stroke='%232f6bff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TB9T36RZPD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-TB9T36RZPD');
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -296,6 +310,12 @@
             <label>Name
               <input type="text" name="name" required placeholder="Your name" />
             </label>
+            <label>Phone / WhatsApp
+              <input type="tel" name="phone" required placeholder="+91..." />
+            </label>
+            <label>Email
+              <input type="email" name="email" placeholder="you@company.com" />
+            </label>
             <label>Business
               <input type="text" name="business" placeholder="Company name" />
             </label>
@@ -311,8 +331,13 @@
             <label>Message
               <textarea name="message" rows="3" placeholder="Briefly describe what you need"></textarea>
             </label>
-            <button type="submit" class="btn btn-primary btn-block">Send on WhatsApp</button>
-            <p class="form-foot">We usually reply the same day.</p>
+            <label class="consent">
+              <input type="checkbox" name="consent" required />
+              <span>I agree to be contacted by Nexora about this enquiry.</span>
+            </label>
+            <input type="hidden" name="location" id="leadLocation" value="" />
+            <button type="submit" class="btn btn-primary btn-block" id="leadSubmit">Send enquiry</button>
+            <p class="form-foot" id="formStatus">We usually reply the same day. Your details are kept private.</p>
           </form>
         </div>
       </div>
@@ -341,6 +366,6 @@
     <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3A2.7 2.7 0 0 0 7 10c0 1.2.9 2.4 1 2.5a11 11 0 0 0 4.2 3.7c.6.3 1 .4 1.4.5a3 3 0 0 0 1.4.1 2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1c0-.2-.2-.2-.4-.3z"/></svg>
   </a>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=4" defer></script>
 </body>
 </html>
